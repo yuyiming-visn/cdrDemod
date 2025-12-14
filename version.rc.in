@@ -1,0 +1,32 @@
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION @PROJECT_VERSION_MAJOR@,@PROJECT_VERSION_MINOR@,@PROJECT_VERSION_PATCH@,0
+ PRODUCTVERSION @PROJECT_VERSION_MAJOR@,@PROJECT_VERSION_MINOR@,@PROJECT_VERSION_PATCH@,0
+ FILEFLAGSMASK 0x3fL
+#ifdef _DEBUG
+ FILEFLAGS 0x1L
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS 0x40004L      // 代替 VOS_NT_WINDOWS32
+ FILETYPE 0x2L        // 代替 VFT_DLL (0x1=EXE, 0x2=DLL)
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904B0" // 标准英语(美国)编码
+        BEGIN
+            VALUE "CompanyName", "\0"
+            VALUE "FileDescription", "CDR Demodulation DLL\0"
+            VALUE "FileVersion", "@PROJECT_VERSION@.0\0"
+            VALUE "InternalName", "\0"
+            VALUE "LegalCopyright", "Copyright (C) 2025\0"
+            VALUE "OriginalFilename", "cdrRelease.dll\0"
+            VALUE "ProductName", "\0"
+            VALUE "ProductVersion", "@PROJECT_VERSION@.0\0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1200  // 0x409=英语, 1200=Unicode
+    END
+END
